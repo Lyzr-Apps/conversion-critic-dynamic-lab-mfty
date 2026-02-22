@@ -1,0 +1,36 @@
+{
+  "agent_name": "Page Research Agent",
+  "agent_id": "699b52cc35710a91572bfd6a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "page_title": "string",
+    "page_url": "string",
+    "industry": "string",
+    "page_type": "string",
+    "headlines": ["string"],
+    "ctas": [
+      {
+        "text": "string",
+        "placement": "string"
+      }
+    ],
+    "form_fields": ["string"],
+    "trust_signals": ["string"],
+    "value_proposition": "string",
+    "above_the_fold_summary": "string",
+    "competitor_insights": [
+      {
+        "competitor_name": "string",
+        "cro_approach": "string"
+      }
+    ],
+    "industry_benchmarks": {
+      "average_conversion_rate": "string",
+      "average_bounce_rate": "string",
+      "form_completion_rate": "string"
+    },
+    "messaging_strategy_notes": "string"
+  }
+}

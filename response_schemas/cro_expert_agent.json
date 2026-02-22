@@ -1,0 +1,40 @@
+{
+  "agent_name": "CRO Expert Agent",
+  "agent_id": "699b52e61558055656c1d7c3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "overall_score": "number",
+    "score_breakdown": {
+      "headline_effectiveness": "number",
+      "cta_optimization": "number",
+      "trust_signals": "number",
+      "form_optimization": "number",
+      "value_proposition_clarity": "number",
+      "visual_hierarchy": "number"
+    },
+    "page_summary": {
+      "strengths": ["string"],
+      "weaknesses": ["string"]
+    },
+    "recommendations": [
+      {
+        "priority": "string",
+        "category": "string",
+        "element_referenced": "string",
+        "issue": "string",
+        "rationale": "string",
+        "recommended_fix": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "quick_wins": ["string"],
+    "strategic_improvements": ["string"],
+    "benchmark_comparison": {
+      "estimated_current_conversion": "string",
+      "industry_average": "string",
+      "potential_after_optimization": "string"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "agent_name": "CRO Analysis Coordinator",
+  "agent_id": "699b530399a581580fa60357",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "managed_agents": ["699b52cc35710a91572bfd6a", "699b52e61558055656c1d7c3"],
+  "response_schema": {
+    "page_overview": {
+      "page_title": "string",
+      "page_url": "string",
+      "industry": "string",
+      "page_type": "string",
+      "value_proposition": "string"
+    },
+    "identified_elements": {
+      "headlines": ["string"],
+      "ctas": [
+        {
+          "text": "string",
+          "placement": "string"
+        }
+      ],
+      "form_fields": ["string"],
+      "trust_signals": ["string"]
+    },
+    "overall_score": "number",
+    "score_breakdown": {
+      "headline_effectiveness": "number",
+      "cta_optimization": "number",
+      "trust_signals": "number",
+      "form_optimization": "number",
+      "value_proposition_clarity": "number",
+      "visual_hierarchy": "number"
+    },
+    "page_summary": {
+      "strengths": ["string"],
+      "weaknesses": ["string"]
+    },
+    "recommendations": [
+      {
+        "priority": "string",
+        "category": "string",
+        "element_referenced": "string",
+        "issue": "string",
+        "rationale": "string",
+        "recommended_fix": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "quick_wins": ["string"],
+    "strategic_improvements": ["string"],
+    "benchmark_comparison": {
+      "estimated_current_conversion": "string",
+      "industry_average": "string",
+      "potential_after_optimization": "string"
+    },
+    "competitor_insights": [
+      {
+        "competitor_name": "string",
+        "cro_approach": "string"
+      }
+    ],
+    "industry_benchmarks": {
+      "average_conversion_rate": "string",
+      "average_bounce_rate": "string",
+      "form_completion_rate": "string"
+    }
+  }
+}

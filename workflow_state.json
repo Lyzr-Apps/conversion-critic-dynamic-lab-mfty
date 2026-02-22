@@ -1,0 +1,32 @@
+{
+  "agents": {
+    "CRO Analysis Coordinator": {
+      "agent_id": "699b530399a581580fa60357",
+      "is_manager": true,
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699b52cc35710a91572bfd6a",
+        "699b52e61558055656c1d7c3"
+      ]
+    },
+    "Page Research Agent": {
+      "agent_id": "699b52cc35710a91572bfd6a",
+      "is_manager": false,
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    "CRO Expert Agent": {
+      "agent_id": "699b52e61558055656c1d7c3",
+      "is_manager": false,
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  },
+  "primary_agent_id": "699b530399a581580fa60357",
+  "all_agent_ids": [
+    "699b530399a581580fa60357",
+    "699b52cc35710a91572bfd6a",
+    "699b52e61558055656c1d7c3"
+  ]
+}

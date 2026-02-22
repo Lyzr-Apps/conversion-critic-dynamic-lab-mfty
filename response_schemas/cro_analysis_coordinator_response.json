@@ -1,0 +1,160 @@
+{
+  "agent_name": "CRO Analysis Coordinator",
+  "agent_id": "699b530399a581580fa60357",
+  "description": "Coordinates the page research and CRO evaluation workflow, aggregates sub-agent outputs into a structured, page-specific CRO report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "page_overview": {
+      "page_title": "string",
+      "page_url": "string",
+      "industry": "string",
+      "page_type": "string",
+      "value_proposition": "string"
+    },
+    "identified_elements": {
+      "headlines": [
+        "string"
+      ],
+      "ctas": [
+        {
+          "text": "string",
+          "placement": "string"
+        }
+      ],
+      "form_fields": [
+        "string"
+      ],
+      "trust_signals": [
+        "string"
+      ]
+    },
+    "overall_score": "number",
+    "score_breakdown": {
+      "headline_effectiveness": "number",
+      "cta_optimization": "number",
+      "trust_signals": "number",
+      "form_optimization": "number",
+      "value_proposition_clarity": "number",
+      "visual_hierarchy": "number"
+    },
+    "page_summary": {
+      "strengths": [
+        "string"
+      ],
+      "weaknesses": [
+        "string"
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": "string",
+        "category": "string",
+        "element_referenced": "string",
+        "issue": "string",
+        "rationale": "string",
+        "recommended_fix": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "quick_wins": [
+      "string"
+    ],
+    "strategic_improvements": [
+      "string"
+    ],
+    "benchmark_comparison": {
+      "estimated_current_conversion": "string",
+      "industry_average": "string",
+      "potential_after_optimization": "string"
+    },
+    "competitor_insights": [
+      {
+        "competitor_name": "string",
+        "cro_approach": "string"
+      }
+    ],
+    "industry_benchmarks": {
+      "average_conversion_rate": "string",
+      "average_bounce_rate": "string",
+      "form_completion_rate": "string"
+    }
+  },
+  "example_response": {
+    "page_overview": {
+      "page_title": "sample string",
+      "page_url": "sample string",
+      "industry": "sample string",
+      "page_type": "sample string",
+      "value_proposition": "sample string"
+    },
+    "identified_elements": {
+      "headlines": [
+        "sample string"
+      ],
+      "ctas": [
+        {
+          "text": "sample string",
+          "placement": "sample string"
+        }
+      ],
+      "form_fields": [
+        "sample string"
+      ],
+      "trust_signals": [
+        "sample string"
+      ]
+    },
+    "overall_score": 0,
+    "score_breakdown": {
+      "headline_effectiveness": 0,
+      "cta_optimization": 0,
+      "trust_signals": 0,
+      "form_optimization": 0,
+      "value_proposition_clarity": 0,
+      "visual_hierarchy": 0
+    },
+    "page_summary": {
+      "strengths": [
+        "sample string"
+      ],
+      "weaknesses": [
+        "sample string"
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": "sample string",
+        "category": "sample string",
+        "element_referenced": "sample string",
+        "issue": "sample string",
+        "rationale": "sample string",
+        "recommended_fix": "sample string",
+        "expected_impact": "sample string"
+      }
+    ],
+    "quick_wins": [
+      "sample string"
+    ],
+    "strategic_improvements": [
+      "sample string"
+    ],
+    "benchmark_comparison": {
+      "estimated_current_conversion": "sample string",
+      "industry_average": "sample string",
+      "potential_after_optimization": "sample string"
+    },
+    "competitor_insights": [
+      {
+        "competitor_name": "sample string",
+        "cro_approach": "sample string"
+      }
+    ],
+    "industry_benchmarks": {
+      "average_conversion_rate": "sample string",
+      "average_bounce_rate": "sample string",
+      "form_completion_rate": "sample string"
+    }
+  }
+}
